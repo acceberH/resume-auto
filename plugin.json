@@ -1,0 +1,6 @@
+{
+  "name": "resume-auto",
+  "version": "1.0.0",
+  "description": "Automated AI job hunting: scrape JDs from LinkedIn/Pinterest, tailor resume, auto-fill applications, track in Notion, monitor Gmail replies",
+  "author": "resume-auto"
+}
